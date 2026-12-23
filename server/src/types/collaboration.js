@@ -1,0 +1,6 @@
+export const WS_CLOSE_CODES = Object.freeze({
+  UNAUTHORIZED: 4401,
+  FORBIDDEN: 4403,
+  BAD_REQUEST: 4400,
+  SERVER_SHUTDOWN: 1001,
+});
